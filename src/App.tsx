@@ -1,6 +1,7 @@
 import './App.css';
 
 const App = () => {
+  console.log('App');
   return (
     <div className="content">
       <h1>Rsbuild with React</h1>
