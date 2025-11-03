@@ -1,3 +1,6 @@
+## This has been fixed in rsbuild 1.6.1!
+Thanks to @chenjiahan!
+
 (not working) Default 1.6.0:
 ![default vscode debugger config with "@rsbuild/core": "1.6.0"](doc/image-1.png)
 
